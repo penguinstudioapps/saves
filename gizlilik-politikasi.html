@@ -1,102 +1,223 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Saves: Gizlilik Politikası</title>
   <style>
-    body {
-      max-width: 760px;
-      margin: 2rem auto;
-      padding: 0 1rem;
-      color: #000;
-      font: 16px/1.6 Georgia, serif;
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #2563eb;
     }
-    h1 { font-size: 1.6rem; margin: 0 0 1rem; }
-    h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
-    p, ul { margin: 0 0 1rem; }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --fg: #e5e7eb;
+        --muted: #9ca3af;
+        --border: #1f2937;
+        --accent: #60a5fa;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    .lang-switch {
+      display: inline-block;
+      margin-bottom: 16px;
+      font-size: 0.95rem;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+    a {
+      color: var(--accent);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
   </style>
 </head>
 <body>
-<p><a href="privacy-policy.html" lang="en">English</a></p>
+  <a class="lang-switch" href="privacy-policy.html">English</a>
 
-<h1>Saves – Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-<p>Son güncellenme: 8 Kasım 2026</p>
+  <h1>Saves: Gizlilik Politikası</h1>
+  <p class="updated">Son güncellenme: 25 Aralık 2026</p>
 
-<p>Bu Gizlilik Politikası, Saves mobil uygulamasını ("Uygulama") kullanırken bilgilerinizin nasıl işlendiğini açıklamaktadır. Uygulamanın geliştiricisi Penguin Studio ("biz"), 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") ve ilgili mevzuat kapsamında veri sorumlusu sıfatıyla sizi bilgilendirmektedir.</p>
+  <p>
+    Bu Gizlilik Politikası, Saves mobil uygulamasını ("Uygulama") kullanırken bilgilerinizin nasıl işlendiğini açıklamaktadır. Uygulamanın geliştiricisi Penguin Studio ("biz"), 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") ve ilgili mevzuat kapsamında veri sorumlusu sıfatıyla sizi bilgilendirmektedir.
+  </p>
 
-<h2>1. Özet</h2>
-<ul>
-  <li>Saves hesap oluşturmanızı gerektirmez; adınız, e-posta adresiniz, telefon numaranız gibi iletişim bilgilerinizi istemeyiz.</li>
-  <li>Kaydettiğiniz bağlantılar, görseller, notlar ve diğer içerikler <strong>yalnızca cihazınızda</strong> saklanır. Bu içerikler sunucularımıza yüklenmez ve tarafımızca görüntülenemez.</li>
-  <li>Uygulama, Google AdMob tarafından sağlanan reklamlar gösterir. AdMob, aşağıda açıklandığı şekilde bazı cihaz verilerini toplayabilir.</li>
-</ul>
+  <h2>1. Özet</h2>
+  <ul>
+    <li>Saves hesap oluşturmanızı gerektirmez; adınız, e-posta adresiniz, telefon numaranız gibi iletişim bilgilerinizi istemeyiz.</li>
+    <li>Kaydettiğiniz bağlantılar, görseller, notlar, kontrol listeleri ve hatırlatıcılar yalnızca cihazınızda saklanır. Bu içerikler sunucularımıza yüklenmez ve tarafımızca görüntülenemez.</li>
+    <li>Uygulama, aşağıda açıklandığı şekilde reklamlar için <strong>Google AdMob</strong> ve hata/kilitlenme teşhisi için <strong>Google Firebase Crashlytics</strong> (yayın sürümlerinde) kullanır.</li>
+  </ul>
 
-<h2>2. Cihazınızda Saklanan Bilgiler</h2>
-<p>Uygulamaya kaydettiğiniz bağlantı, görsel, metin ve notlar (diğer uygulamalardan Saves'e paylaştığınız içerikler dahil) cihazınızdaki yerel bir veritabanında saklanır. Bu içerikler cihazınızda kalır ve bize iletilmez.</p>
-<p>Cihazınızda Android yedekleme özelliği açıksa, Android uygulama verilerini Google hesabınızdaki cihaz yedeğine dahil edebilir. Bu yedekleme bizim tarafımızdan değil, cihaz ayarlarınız ve Google'ın gizlilik politikası çerçevesinde Google tarafından yönetilir.</p>
+  <h2>2. Cihazınızda Yerel Olarak Saklanan Bilgiler</h2>
+  <p>
+    Uygulamaya kaydettiğiniz bağlantı, görsel, metin, not ve kontrol listeleri (diğer uygulamalardan Saves'e paylaştığınız içerikler dahil) cihazınızdaki yerel veritabanında ve uygulama depolama alanında saklanır. Bu içerikler cihazınızda kalır ve sunucularımıza iletilmez.
+  </p>
+  <p>
+    <strong>Çöp Kutusu ve Otomatik Silme:</strong> Sildiğiniz öğeler geri alabilmeniz için uygulama içi Çöp Kutusu'na taşınır ve cihazınızda en fazla 30 gün saklanır. 30 günün sonunda (veya Çöp Kutusu'nu boşalttığınızda ya da Uygulamayı kaldırdığınızda) cihazınızdan kalıcı olarak silinir.
+  </p>
+  <p>
+    <strong>Android Cihaz Yedeklemesi:</strong> Cihazınızda Android yedekleme özelliği açıksa, Android uygulama veritabanını, kaydedilen dosyaları ve genel tercihleri Google hesabınızdaki cihaz yedeğine veya cihaz aktarımına dahil edebilir. Güvenlik açısından kilit tercihleri (<code>app_lock_prefs.xml</code>) ve yerel reklam sıklık sayaçları (<code>interstitial_ad_prefs.xml</code>) bulut yedeklemesi ve cihaz aktarımının dışında tutulmaktadır. Yedekleme süreci bizim tarafımızdan değil, cihaz ayarlarınız ve Google'ın gizlilik politikası çerçevesinde Google tarafından yönetilir.
+  </p>
 
-<h2>3. Bağlantı Önizlemeleri</h2>
-<p>Bir web bağlantısı kaydettiğinizde Uygulama, önizleme bilgilerini (sayfa başlığı, açıklama ve görsel gibi) almak için doğrudan ilgili web sitesine bağlanır. Her web isteğinde olduğu gibi, bağlantı verdiğiniz site IP adresinizi ve temel cihaz bilgilerinizi görebilir. Bu bilgiler bize ulaşmaz ve tarafımızca saklanmaz. Kaydettiğiniz sitelerin gizlilik politikalarını incelemenizi öneririz.</p>
+  <h2>3. Pano (Clipboard) Önerileri</h2>
+  <p>
+    Uygulamayı açtığınızda veya ön plana getirdiğinizde, cihaz panonuzda yakın zamanda kopyalanmış bir bağlantı, metin veya görsel varsa size tek dokunuşla hızlı kaydetme önerisi sunmak amacıyla pano içeriği yalnızca cihazınızda yerel olarak kontrol edilebilir. Pano içeriği siz kaydetmeyi seçmedikçe saklanmaz ve hiçbir şekilde bize veya üçüncü taraflara gönderilmez.
+  </p>
 
-<h2>4. Reklamlar (Google AdMob)</h2>
-<p>Uygulama, Google LLC / Google Ireland Limited tarafından sunulan Google AdMob aracılığıyla banner ve geçiş (interstitial) reklamları gösterir. AdMob; reklam sunmak, reklam performansını ölçmek ve dolandırıcılığı önlemek amacıyla aşağıdaki bilgileri otomatik olarak toplayıp işleyebilir:</p>
-<ul>
-  <li>Reklam kimliği (Android Advertising ID) ve diğer cihaz tanımlayıcıları</li>
-  <li>IP adresi ve buna dayalı yaklaşık konum</li>
-  <li>Cihaz bilgileri (model, işletim sistemi, dil, ayarlar)</li>
-  <li>Uygulama ve reklam etkileşim verileri (ör. reklam gösterimleri ve tıklamalar)</li>
-  <li>Reklamlarla ilgili kilitlenme kayıtları ve performans verileri gibi teşhis verileri</li>
-</ul>
-<p>Tercihlerinize ve bulunduğunuz bölgeye bağlı olarak reklamlar kişiselleştirilmiş veya kişiselleştirilmemiş olabilir. Reklam kimliğinizi dilediğiniz zaman sıfırlayabilir veya kişiselleştirilmiş reklamları cihaz ayarlarınızdan kapatabilirsiniz (cihazınıza göre <em>Ayarlar &gt; Google &gt; Reklamlar</em> veya <em>Ayarlar &gt; Gizlilik &gt; Reklamlar</em>).</p>
-<p>Google'ın verileri nasıl kullandığı hakkında ayrıntılı bilgi için:</p>
-<ul>
-  <li><a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a></li>
-  <li><a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google, hizmetlerini kullanan site veya uygulamalardaki bilgileri nasıl kullanır?</a></li>
-</ul>
-<p>Avrupa Ekonomik Alanı (AEA), Birleşik Krallık veya İsviçre'de bulunuyorsanız, kişiselleştirilmiş reklamlar gösterilmeden önce onayınız istenir ve bu tercihinizi dilediğiniz zaman Uygulama içinden değiştirebilirsiniz.</p>
+  <h2>4. Uygulama Kilidi ve Biyometrik Doğrulama</h2>
+  <p>
+    İsteğe bağlı Uygulama Kilidi'ni etkinleştirdiğinizde şifreniz yalnızca cihazınızda tuzlanmış kriptografik özet (PBKDF2-HMAC-SHA256) olarak saklanır ve cihaz dışına çıkmaz.
+  </p>
+  <p>
+    Parmak izi veya biyometrik kilit açmayı kullanırsanız (<code>USE_BIOMETRIC</code> izni), doğrulama işlemi tamamen Android işletim sisteminin <code>BiometricPrompt</code> API'si üzerinden cihaz içinde gerçekleştirilir. Uygulama yalnızca işletim sisteminden doğrulamanın başarılı veya başarısız olduğu bilgisini alır; parmak izi veya biyometrik verilerinize hiçbir şekilde erişmez, okumaz, saklamaz ve aktarmaz.
+  </p>
 
-<h2>5. Kişisel Verilerin İşlenme Amaçları ve Hukuki Sebepleri</h2>
-<p>Kişisel verileri doğrudan kendimiz toplamıyoruz. Google AdMob tarafından işlenen veriler; reklamların gösterilmesi, reklam performansının ölçülmesi, dolandırıcılık ve kötüye kullanımın önlenmesi ve Uygulamanın ücretsiz sunulabilmesi amaçlarıyla işlenir.</p>
-<p>Bu veriler, otomatik yollarla (Uygulamaya entegre edilen AdMob SDK'sı aracılığıyla) toplanır ve KVKK m. 5/2-f kapsamında <strong>meşru menfaat</strong> ile kişiselleştirilmiş reklamlar bakımından gerekli olduğu hallerde <strong>açık rızanıza</strong> dayanılarak işlenir. AEA ve Birleşik Krallık'taki kullanıcılar için kişiselleştirilmiş reklamlar GDPR kapsamında açık rızaya; kişiselleştirilmemiş reklamlar, güvenlik ve dolandırıcılığın önlenmesi ise meşru menfaate dayanır. Rızanızı dilediğiniz zaman geri alabilirsiniz.</p>
+  <h2>5. Bildirimler ve Yerel Hatırlatıcılar</h2>
+  <p>
+    Onay vermeniz halinde (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code> ve <code>RECEIVE_BOOT_COMPLETED</code> izinleriyle), kaydettiğiniz öğeler için zamanlı hatırlatıcılar kurabilir ve isteğe bağlı olarak uzun süre etkileşimde bulunmadığınız öğeler için yerel "Akıllı Hatırlatıcılar" alabilirsiniz. Tüm hatırlatıcı zamanlamaları, son açılış zamanı ve öğe etkileşim sayaçları yalnızca cihazınızda tutulur; uzaktan push bildirim sunucusu kullanılmaz.
+  </p>
 
-<h2>6. Kişisel Verilerin Aktarılması</h2>
-<p>Kişisel verilerinizi satmıyoruz. Kaydettiğiniz içerikleri hiç kimseyle paylaşmıyoruz. AdMob SDK'sı tarafından toplanan veriler, yukarıda belirtilen amaçlarla Google'a ve gerektiğinde Google'ın reklam iş ortaklarına aktarılır. Kanunen zorunlu olması veya yetkili kamu kurum ve kuruluşlarının usulüne uygun talebi halinde bilgiler ilgili makamlarla paylaşılabilir.</p>
+  <h2>6. Bağlantı Önizlemeleri, Uzak Görseller ve Gömülü YouTube Oynatıcı</h2>
+  <p>
+    <strong>Bağlantı Önizlemeleri ve Kapak Görselleri:</strong> Bir web bağlantısı kaydettiğinizde Uygulama, önizleme bilgilerini (sayfa başlığı, açıklama ve önizleme görsel adresi gibi) almak için doğrudan ilgili web sitesine bağlanır. Kaydedilen bağlantılar görüntülendiğinde kapak görselleri de doğrudan kaynak adreslerinden yüklenir. Her web isteğinde olduğu gibi, bağlantı verdiğiniz veya görselini yüklediğiniz site IP adresinizi ve temel cihaz/ağ bilgilerinizi görebilir. Bu bilgiler bize ulaşmaz ve tarafımızca saklanmaz.
+  </p>
+  <p>
+    <strong>Uygulama İçi YouTube Oynatıcı:</strong> Bir YouTube bağlantısını kaydettiğinizde veya Uygulama içinde oynattığınızda küçük resimler YouTube'dan yüklenebilir ve video oynatma işlemi gömülü YouTube IFrame Oynatıcı üzerinden gerçekleştirilir. Gömülü YouTube içeriklerini oynattığınızda Google/YouTube; IP adresinizi, cihaz bilgilerinizi, çerezleri ve oynatma etkileşimlerinizi
+    <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Hizmet Şartları</a> ve
+    <a href="https://policies.google.com/privacy?hl=tr" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a> kapsamında doğrudan işleyebilir.
+  </p>
 
-<h2>7. Yurt Dışına Veri Aktarımı</h2>
-<p>Google, verileri Amerika Birleşik Devletleri başta olmak üzere Türkiye dışındaki ülkelerde işleyebilir. Bu aktarım, KVKK m. 9'da öngörülen şartlar ve Google'ın uyguladığı standart sözleşmeler gibi uygun güvenceler çerçevesinde gerçekleştirilir.</p>
+  <h2>7. Reklamlar (Google AdMob ve Rıza Yönetimi)</h2>
+  <p>
+    Uygulama, Google LLC / Google Ireland Limited tarafından sunulan Google AdMob aracılığıyla banner ve geçiş (interstitial) reklamları gösterir. AdMob; reklam sunmak, reklam performansını ölçmek ve dolandırıcılığı önlemek amacıyla aşağıdaki bilgileri otomatik olarak toplayıp işleyebilir:
+  </p>
+  <ul>
+    <li>Reklam kimliği (Android Advertising ID) ve diğer cihaz tanımlayıcıları</li>
+    <li>IP adresi ve buna dayalı yaklaşık konum</li>
+    <li>Cihaz bilgileri (model, işletim sistemi, dil, ayarlar)</li>
+    <li>Uygulama ve reklam etkileşim verileri (ör. reklam gösterimleri ve tıklamalar)</li>
+    <li>Reklamlarla ilgili kilitlenme kayıtları ve performans verileri gibi teşhis verileri</li>
+  </ul>
+  <p>
+    Avrupa Ekonomik Alanı (AEA), Birleşik Krallık, İsviçre veya ilgili ABD eyaletlerinde bulunuyorsanız, Uygulama Google Kullanıcı Mesajlaşma Platformu (UMP) aracılığıyla kişiselleştirilmiş reklamlar gösterilmeden önce onayınızı ister ve reklamlar yalnızca onay durumu izin verdiğinde başlatılır. Yasal olarak gerekli bölgelerde tercihlerinizi dilediğiniz zaman Uygulama içindeki <strong>Ayarlar &gt; Gizlilik Seçenekleri</strong> üzerinden değiştirebilirsiniz. Ayrıca reklam kimliğinizi sıfırlayabilir veya kişiselleştirilmiş reklamları cihaz ayarlarınızdan kapatabilirsiniz (Ayarlar &gt; Google &gt; Reklamlar veya Ayarlar &gt; Gizlilik &gt; Reklamlar).
+  </p>
+  <p>Google'ın verileri nasıl kullandığı hakkında ayrıntılı bilgi için:</p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy?hl=tr" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a></li>
+    <li><a href="https://policies.google.com/technologies/partner-sites?hl=tr" target="_blank" rel="noopener noreferrer">Google, hizmetlerini kullanan site veya uygulamalardaki bilgileri nasıl kullanır?</a></li>
+  </ul>
 
-<h2>8. Saklama Süresi ve Silme</h2>
-<p>Uygulamaya kaydettiğiniz içerikler, siz Uygulama içinden silene, Uygulama verilerini temizleyene veya Uygulamayı kaldırana kadar cihazınızda kalır. Uygulamayı kaldırdığınızda cihazda saklanan tüm Uygulama verileri silinir. Google AdMob tarafından toplanan veriler <a href="https://policies.google.com/technologies/retention?hl=tr">Google'ın saklama politikalarına</a> göre saklanır.</p>
+  <h2>8. Çökme Raporlama ve Teşhis Verileri (Google Firebase Crashlytics)</h2>
+  <p>
+    Yayın (release) sürümlerinde Uygulama; çökmeleri tespit etmek, kararlılık sorunlarını gidermek ve uygulama kalitesini artırmak için <strong>Google Firebase Crashlytics</strong> (Google LLC / Google Ireland Limited) kullanır. Firebase Crashlytics otomatik olarak şu teşhis verilerini toplayabilir:
+  </p>
+  <ul>
+    <li>Çökme yığın izleri (stack trace) ve hata teşhis kayıtları</li>
+    <li>Çökme anındaki cihaz modeli, işletim sistemi sürümü, uygulama sürümü ve temel cihaz durumu</li>
+    <li>Takma adlı Crashlytics kurulum kimlikleri (UUID)</li>
+  </ul>
+  <p>
+    Kaydettiğiniz notlar, bağlantılar veya görseller çökme raporlarına kasıtlı olarak dahil edilmez. Ayrıntılı bilgi için
+    <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Gizlilik ve Güvenlik</a> sayfasını ve
+    <a href="https://policies.google.com/privacy?hl=tr" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a>'nı inceleyebilirsiniz.
+  </p>
 
-<h2>9. Veri Güvenliği</h2>
-<p>Kaydettiğiniz içerikler, Android'in güvenlik modeliyle korunan, Uygulamaya özel depolama alanında saklanır. AdMob SDK'sı tarafından iletilen veriler aktarım sırasında şifrelenir.</p>
+  <h2>9. Kişisel Verilerin İşlenme Amaçları ve Hukuki Sebepleri</h2>
+  <p>
+    Kişisel verileri doğrudan kendi sunucularımızda toplamıyoruz. Uygulamaya entegre edilen üçüncü taraf SDK'lar tarafından işlenen veriler yalnızca yukarıda belirtilen amaçlarla işlenir:
+  </p>
+  <ul>
+    <li><strong>Google AdMob / UMP:</strong> Reklamların gösterilmesi, reklam performansının ölçülmesi, dolandırıcılık ve kötüye kullanımın önlenmesi ve Uygulamanın ücretsiz sunulabilmesi amacıyla işlenir. Bu veriler KVKK m. 5/2-f kapsamında meşru menfaat ile kişiselleştirilmiş reklamlar bakımından gerekli olduğu hallerde açık rızanıza dayanılarak işlenir. AEA ve Birleşik Krallık'taki kullanıcılar için kişiselleştirilmiş reklamlar GDPR kapsamında açık rızaya; kişiselleştirilmemiş reklamlar, güvenlik ve dolandırıcılığın önlenmesi ise meşru menfaate dayanır. Rızanızı dilediğiniz zaman geri alabilirsiniz.</li>
+    <li><strong>Google Firebase Crashlytics:</strong> Uygulama çökmelerinin tespiti, kararlılığın ve güvenliğin sağlanması amacıyla KVKK m. 5/2-f (GDPR m. 6/1-f) kapsamında meşru menfaatimize dayanılarak işlenir.</li>
+  </ul>
 
-<h2>10. KVKK Kapsamındaki Haklarınız</h2>
-<p>KVKK m. 11 uyarınca veri sorumlusuna başvurarak aşağıdaki haklarınızı kullanabilirsiniz:</p>
-<ul>
-  <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme,</li>
-  <li>Kişisel verileriniz işlenmişse buna ilişkin bilgi talep etme,</li>
-  <li>Kişisel verilerinizin işlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
-  <li>Yurt içinde veya yurt dışında kişisel verilerinizin aktarıldığı üçüncü kişileri bilme,</li>
-  <li>Kişisel verilerinizin eksik veya yanlış işlenmiş olması hâlinde bunların düzeltilmesini isteme,</li>
-  <li>KVKK m. 7'de öngörülen şartlar çerçevesinde kişisel verilerinizin silinmesini veya yok edilmesini isteme,</li>
-  <li>Düzeltme, silme veya yok etme işlemlerinin kişisel verilerinizin aktarıldığı üçüncü kişilere bildirilmesini isteme,</li>
-  <li>İşlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme,</li>
-  <li>Kişisel verilerinizin kanuna aykırı olarak işlenmesi sebebiyle zarara uğramanız hâlinde zararın giderilmesini talep etme.</li>
-</ul>
-<p>Kişisel verilerinizi sunucularımızda saklamadığımız için taleplerin çoğu doğrudan cihazınızda karşılanabilir (ör. içerikleri silmek veya Uygulamayı kaldırmak). Google tarafından işlenen veriler için cihazınızın reklam ayarlarını veya <a href="https://myadcenter.google.com/">Google Reklam Merkezim</a> sayfasını kullanabilirsiniz. Başvurularınızı aşağıdaki e-posta adresine iletebilirsiniz; talepleriniz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır. Ayrıca Kişisel Verileri Koruma Kurulu'na şikâyette bulunma hakkınız saklıdır.</p>
-<p>Türkiye dışında yaşıyorsanız, AB/Birleşik Krallık GDPR, Kaliforniya CCPA/CPRA veya Brezilya LGPD gibi yasalar kapsamında benzer haklara sahip olabilirsiniz; bu haklarınızı da aynı iletişim adresi üzerinden kullanabilirsiniz.</p>
+  <h2>10. Kişisel Verilerin Aktarılması</h2>
+  <p>
+    Kişisel verilerinizi satmıyoruz. Kaydettiğiniz içerikleri hiç kimseyle paylaşmıyoruz. AdMob SDK'sı ve Firebase Crashlytics SDK'sı tarafından toplanan veriler, yukarıda belirtilen amaçlarla Google'a ve AdMob kapsamında gerektiğinde Google'ın reklam iş ortaklarına aktarılır. Kanunen zorunlu olması veya yetkili kamu kurum ve kuruluşlarının usulüne uygun talebi halinde bilgiler ilgili makamlarla paylaşılabilir.
+  </p>
 
-<h2>11. Çocukların Gizliliği</h2>
-<p>Uygulama 13 yaşın (veya ülkenizdeki eşdeğer asgari yaşın) altındaki çocuklara yönelik değildir. Çocuklardan bilerek kişisel veri toplamayız. Bir çocuğun Uygulama aracılığıyla kişisel veri paylaştığını düşünüyorsanız lütfen bizimle iletişime geçin; gerekli adımları atarız.</p>
+  <h2>11. Yurt Dışına Veri Aktarımı</h2>
+  <p>
+    Google; AdMob, Firebase Crashlytics ve gömülü YouTube oynatma kapsamında verileri Amerika Birleşik Devletleri başta olmak üzere Türkiye dışındaki ülkelerde işleyebilir. Bu aktarım, KVKK m. 9'da öngörülen şartlar ve Google'ın uyguladığı standart sözleşmeler gibi uygun güvenceler çerçevesinde gerçekleştirilir.
+  </p>
 
-<h2>12. Politikadaki Değişiklikler</h2>
-<p>Bu Gizlilik Politikası zaman zaman güncellenebilir. Değişiklikler, "Son güncellenme" tarihi yenilenerek bu sayfada yayımlanır. Değişikliklerin yürürlüğe girmesinden sonra Uygulamayı kullanmaya devam etmeniz, güncellenmiş politikayı kabul ettiğiniz anlamına gelir.</p>
+  <h2>12. Saklama Süresi ve Silme</h2>
+  <p>
+    Uygulamaya kaydettiğiniz içerikler siz Uygulama içinden silene (Çöp Kutusu'na taşınan öğeler 30 gün sonra otomatik silinir), Uygulama verilerini temizleyene veya Uygulamayı kaldırana kadar cihazınızda kalır. Uygulamayı kaldırdığınızda cihazda saklanan tüm Uygulama verileri silinir. Google AdMob tarafından toplanan veriler
+    <a href="https://policies.google.com/technologies/retention?hl=tr" target="_blank" rel="noopener noreferrer">Google'ın saklama politikalarına</a> göre, Firebase Crashlytics çökme kayıtları ise Firebase'in standart saklama süresi kapsamında genellikle 90 gün süreyle saklanır.
+  </p>
 
-<h2>13. İletişim</h2>
-<p>Bu Gizlilik Politikası hakkında sorularınız için veya haklarınızı kullanmak üzere bizimle iletişime geçebilirsiniz:</p>
-<p>Penguin Studio<br>
-E-posta: <a href="mailto:kemaldeliceli@gmail.com">kemaldeliceli@gmail.com</a></p>
+  <h2>13. Veri Güvenliği</h2>
+  <p>
+    Kaydettiğiniz içerikler, Android'in güvenlik modeliyle korunan Uygulamaya özel depolama alanında saklanır; isteğe bağlı Uygulama Kilidi şifreniz ise tuzlanmış PBKDF2-HMAC-SHA256 özeti olarak tutulur. AdMob, UMP ve Firebase Crashlytics SDK'ları tarafından iletilen veriler ile HTTPS bağlantı önizleme istekleri aktarım sırasında şifrelenir.
+  </p>
+
+  <h2>14. KVKK Kapsamındaki Haklarınız</h2>
+  <p>KVKK m. 11 uyarınca veri sorumlusuna başvurarak aşağıdaki haklarınızı kullanabilirsiniz:</p>
+  <ul>
+    <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme,</li>
+    <li>Kişisel verileriniz işlenmişse buna ilişkin bilgi talep etme,</li>
+    <li>Kişisel verilerinizin işlenme amacını ve bunların amacına uygun kullanılmadığını öğrenme,</li>
+    <li>Yurt içinde veya yurt dışında kişisel verilerinizin aktarıldığı üçüncü kişileri bilme,</li>
+    <li>Kişisel verilerinizin eksik veya yanlış işlenmiş olması hâlinde bunların düzeltilmesini isteme,</li>
+    <li>KVKK m. 7'de öngörülen şartlar çerçevesinde kişisel verilerinizin silinmesini veya yok edilmesini isteme,</li>
+    <li>Düzeltme, silme veya yok etme işlemlerinin kişisel verilerinizin aktarıldığı üçüncü kişilere bildirilmesini isteme,</li>
+    <li>İşlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme,</li>
+    <li>Kişisel verilerinizin kanuna aykırı olarak işlenmesi sebebiyle zarara uğramanız hâlinde zararın giderilmesini talep etme.</li>
+  </ul>
+  <p>
+    Kişisel verilerinizi sunucularımızda saklamadığımız için taleplerin çoğu doğrudan cihazınızda karşılanabilir (ör. içerikleri silmek veya Uygulamayı kaldırmak). Google tarafından işlenen veriler için Uygulama içi Gizlilik Seçeneklerini (gösterilen bölgelerde), cihazınızın reklam ayarlarını veya
+    <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google Reklam Merkezim</a> sayfasını kullanabilirsiniz. Başvurularınızı aşağıdaki e-posta adresine iletebilirsiniz; talepleriniz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır. Ayrıca Kişisel Verileri Koruma Kurulu'na şikâyette bulunma hakkınız saklıdır.
+  </p>
+  <p>
+    Türkiye dışında yaşıyorsanız, AB/Birleşik Krallık GDPR, Kaliforniya CCPA/CPRA veya Brezilya LGPD gibi yasalar kapsamında benzer haklara sahip olabilirsiniz; bu haklarınızı da aynı iletişim adresi üzerinden kullanabilirsiniz.
+  </p>
+
+  <h2>15. Çocukların Gizliliği</h2>
+  <p>
+    Uygulama 13 yaşın (veya ülkenizdeki eşdeğer asgari yaşın) altındaki çocuklara yönelik değildir. Çocuklardan bilerek kişisel veri toplamayız. Bir çocuğun Uygulama aracılığıyla kişisel veri paylaştığını düşünüyorsanız lütfen bizimle iletişime geçin; gerekli adımları atarız.
+  </p>
+
+  <h2>16. Politikadaki Değişiklikler</h2>
+  <p>
+    Bu Gizlilik Politikası zaman zaman güncellenebilir. Değişiklikler, "Son güncellenme" tarihi yenilenerek bu sayfada yayımlanır. Değişikliklerin yürürlüğe girmesinden sonra Uygulamayı kullanmaya devam etmeniz, güncellenmiş politikayı kabul ettiğiniz anlamına gelir.
+  </p>
+
+  <h2>17. İletişim</h2>
+  <p>
+    Bu Gizlilik Politikası hakkında sorularınız için veya haklarınızı kullanmak üzere bizimle iletişime geçebilirsiniz:<br />
+    Penguin Studio E-posta: <a href="mailto:kemaldeliceli@gmail.com">kemaldeliceli@gmail.com</a>
+  </p>
 </body>
 </html>
